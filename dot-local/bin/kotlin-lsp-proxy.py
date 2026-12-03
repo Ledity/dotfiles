@@ -5,7 +5,7 @@ import subprocess
 import sys
 import threading
 
-SERVER = ["kotlin-lsp", "--stdio"]
+SERVER = ["intellij-server", "--stdio"]
 lock = threading.Lock()
 completion_ids = set()
 

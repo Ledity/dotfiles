@@ -7,3 +7,5 @@ model add polza-deepseek/deepseek/deepseek-v4.1-flash-1214 \
   --name "DeepSeek: DeepSeek V4.1 Flash 1214" \
   --context-window 1048576 \
   --default-max-tokens 943718
+
+mcp add docx --type stdio --command docx-mcp-server

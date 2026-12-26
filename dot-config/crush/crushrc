@@ -1,0 +1,9 @@
+provider add polza-deepseek \
+  --type completions \
+  --base-url "https://polza.ai/api/v1" \
+  --api-key "$POLZA_DEEPSEEK_ONLY_API_KEY"
+
+model add polza-deepseek/deepseek/deepseek-v4.1-flash-1214 \
+  --name "DeepSeek: DeepSeek V4.1 Flash 1214" \
+  --context-window 1048576 \
+  --default-max-tokens 943718
